@@ -11,7 +11,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const apiKey = process.env.OPENROUTER_API_KEY;
+    const apiKey = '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';
     if (!apiKey) {
       return NextResponse.json(
         { error: 'OpenRouter API key is not configured' },
